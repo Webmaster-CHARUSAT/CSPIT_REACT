@@ -20,7 +20,7 @@ const undergraduate = [
   {
     title: "Civil Engineering",
     img: "images/programs/programs-2.webp",
-    link: "https://cspitcivil.com/",
+    link: "#",
   },
   {
     title: "Computer Engineering",
@@ -58,13 +58,13 @@ const postgraduate = [
   {
     title: "Structural Engineering",
     img: "images/programs/programs-2.webp",
-    link: "https://cspitcivil.com/",
+    link: "#",
   },
-  {
-    title: "Thermal Engineering",
-    img: "images/programs/programs-11.webp",
-    link: "https://charusat.ac.in/cspit/me/",
-  },
+  // {
+  //   title: "Thermal Engineering",
+  //   img: "images/programs/programs-11.webp",
+  //   link: "https://charusat.ac.in/cspit/me/",
+  // },
   {
     title: "PGDEAMT",
     img: "images/programs/programs-10.webp",
@@ -115,17 +115,19 @@ const Programs = () => (
   <section
     id="programs"
     className=" pt-6 pb-12"
-    style={{  background:'#e1e1e1' }}
+    style={{ background: "#e1e1e1" }}
   >
     <div className="max-w-7xl mx-auto px-4">
       <h2
-  className="text-center mb-4 tracking-wide"
-  style={{ fontSize: "2.5rem", fontWeight:"bold",
-    fontFamily:"Roboto, sans-serif",
-   }}
->
-  PROGRAMS OFFERED
-</h2>
+        className="text-center mb-4 tracking-wide"
+        style={{
+          fontSize: "2.5rem",
+          fontWeight: "bold",
+          fontFamily: "Roboto, sans-serif",
+        }}
+      >
+        PROGRAMS OFFERED
+      </h2>
 
       {/* UG Programs */}
       <div id="under-graduate-programs">
